@@ -1,0 +1,29 @@
+wtfminer license
+Copyright (c) 2026 cypherpunk-us. All rights reserved.
+
+1. Use. You may download, install and run wtfminer, for personal or commercial mining, on any number
+   of machines, free of charge.
+
+2. Redistribution. You may redistribute wtfminer only as the unmodified release archives or binaries
+   published by the author, including this license, THIRD-PARTY-NOTICES.md and
+   THIRD-PARTY-LICENSES.txt.
+
+3. Dev fee. wtfminer mines 2% of its hashes for the author, as described in README.md. You may not
+   modify, patch, wrap or otherwise alter wtfminer to remove, reduce or redirect the dev fee, and you
+   may not distribute a version that does.
+
+4. No reverse engineering. Except where applicable law expressly permits it despite this
+   restriction, you may not decompile, disassemble or reverse engineer wtfminer.
+
+5. Third-party components. Components listed in THIRD-PARTY-NOTICES.md are licensed under their own
+   terms, which are not restricted by this license.
+
+6. Your hardware and your settings. Mining puts sustained load on hardware. Overclocking,
+   undervolting, memory clock changes (including the optional --cmp-mem405 helper) and power limits
+   are your choice and your responsibility.
+
+7. No warranty. WTFMINER IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE
+   AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, INCLUDING LOST REVENUE, HARDWARE DAMAGE OR ELECTRICITY COSTS, WHETHER IN AN ACTION OF
+   CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH WTFMINER OR ITS USE.
